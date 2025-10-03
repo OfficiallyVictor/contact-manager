@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Contact Manager</h1>
+            <p class="subtitle">Manage your contacts easily and efficiently</p>
+        </header>
+
+        <div class="app-container">
+            <section class="form-section">
+                <h2 class="form-title" id="form-title">Add New Contact</h2>
+                <form id="contact-form">
+                    <input type="hidden" id="contact-id">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" rows="3"></textarea>
+                    </div>
+                    <div class="actions">
+                        <button type="submit" class="btn btn-primary" id="submit-btn">Add Contact</button>
+                        <button type="button" class="btn btn-secondary" id="cancel-btn" style="display: none;">Cancel</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="contacts-section">
+                <div class="contacts-header">
+                    <h2 class="form-title">My Contacts</h2>
+                    <div class="search-box">
+                        <input type="text" id="search" placeholder="Search contacts...">
+                    </div>
+                </div>
+
+                <div class="contact-list" id="contact-list">
+                    <!-- Contacts will be displayed here -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal" id="delete-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Delete Contact</h3>
+                <button class="close-btn" id="close-delete-modal">&times;</button>
+            </div>
+            <p>Are you sure you want to delete this contact? This action cannot be undone.</p>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" id="cancel-delete">Cancel</button>
+                <button class="btn btn-danger" id="confirm-delete">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+     <script src="script.js"></script>
+</body>
+</html>
