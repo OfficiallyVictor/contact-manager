@@ -19,7 +19,7 @@
         }
 
         body {
-            background-color: #f5f7fb;
+            background-color: rgb(3, 3, 38);
             color: var(--dark);
             line-height: 1.6;
         }
@@ -43,7 +43,7 @@
         }
 
         .subtitle {
-            color: var(--gray);
+            color: var(--light);
             font-size: 1.1rem;
         }
 
